@@ -1,0 +1,16 @@
+[package]
+name = "rusty_monero_raem"
+version = "0.1.0"
+edition = "2021"
+
+[build-dependencies] 
+cmake = "0.1"                                    # Uma ferramenta para o Rust conseguir disparar a compilação do código C++ automaticamente.
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+libc = "0.2"
+hex = "0.4"
+core_affinity = "0.8"
